@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --gray: #dedede;
+    --white: #f5f5f5;
+    --black: #2e2e2e;
+    --red: #6e3c35;
+    --blue: #35516e;
+    --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--gray); color: var(--black); font-family: system-ui, sans-serif; line-height: 1.6; }
+h1, h2, .logo { font-family: 'Prompt', Arial, Helvetica, sans-serif; line-height: 1.2; }
+h1 { color: var(--red); font-size: clamp(1.8rem, 5vw, 2.8rem); }
+main { max-width: 1080px; margin: 0 auto; padding: 1rem; min-height: 75vh; }
+footer { text-align: center; padding: 1.5rem; }
+img { max-width: 100%; display: block; border-radius: var(--radius); }
+
+.site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 1.5rem; background: var(--blue); }
+nav { display: flex; gap: 1.25rem; }
+.search-bar, .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.search-bar input { flex: 1; min-width: 180px; }
+input[type='search'], select { font: inherit; padding: 0.6rem 0.8rem; border: 2px solid var(--black); border-radius: var(--radius); background: var(--white); color: var(--black); }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+app-recipe-card { display: flex; }
+.card { display: flex; flex-direction: column; width: 100%; background: var(--white); border: 1px solid var(--black); border-radius: var(--radius); padding: 0.75rem; transition: transform 0.15s; }
+.card h2 { font-size: 1.2rem; flex: 1;}
+
+.details { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem; margin-top: 1.5rem; }
+.details li { margin-bottom: 0.5rem; }
+.checklist { list-style: none; padding: 0; }
+.checklist input { accent-color: var(--blue); width: 1.1rem; height: 1.1rem; }
+.checklist input:checked + span { text-decoration: line-through; }
+.tags { font-style: italic; }
+
+.cook { text-align: center; max-width: 760px; margin: 0 auto; }
+.step-count { font-weight: 700; color: var(--blue); }
+.step-text { font-size: clamp(1.5rem, 4vw, 2.2rem); min-height: 8em; }
+.cook progress { width: 100%; accent-color: var(--red); }
+.cook .actions { justify-content: center; margin: 1rem 0; }
+
+@media (max-width: 800px) {
+    .grid { grid-template-columns: repeat(2, 1 fr); }
+    .details { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+    .grid { grid-template-columns: 1fr; }
+}

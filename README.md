@@ -1,14 +1,14 @@
 # A5
 ## Authors
-Names: [student names here]
+Names: Tanyawan Kylie Thongsrinoon, Gabrielle Neve Landavora
 
-Emails: [student emails here]
+Emails: thongsrt@uci.edu, glandavo@uci.edu
 
 Note: the README template uses the word "app" to mean the "website" OR "mobile app" you build for this project.
 
 ## Project Basics
 1. What framework(s) did you use?
-
+Angular
 
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
@@ -24,7 +24,7 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
-
+None outside our pair.
 
 
 ## Requirements
