@@ -1,0 +1,36 @@
+{
+  "hash": "ddd7f727",
+  "configHash": "5ec35509",
+  "lockfileHash": "fd33bc96",
+  "browserHash": "423cfd3a",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "94410bb5",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "146e145d",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "1f29d66f",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "core-CIHwh6w0": {
+      "file": "core-CIHwh6w0.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-KamHlGAv": {
+      "file": "platform-browser-KamHlGAv.js",
+      "isDynamicEntry": false
+    }
+  }
+}
