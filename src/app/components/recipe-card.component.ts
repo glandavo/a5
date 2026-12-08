@@ -6,7 +6,7 @@ import { FavoritesService } from '../services/favorites.service';
     selector: 'app-recipe-card',
     template: `
         <div class="card">
-            <img [src]="meal.strMealThumb" alt="" />
+            <img [src]="meal.strMealThumb" alt="'Photo of ' + meal.strlMeal" />
             <h2>{{ meal.strMeal }}</h2>
             <button (click)="favorites.toggle(meal)" [attr.aria-pressed]="favorites.isSaved(meal.idMeal)">
                 {{ favorites.isSaved(meal.idMeal) ? 'Saved' : 'Save' }}

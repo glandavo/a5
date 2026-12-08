@@ -198,11 +198,6 @@ nav a {
     font-weight: 700;
 }
 
-:focus-visible {
-    outline: 3px solid var(--red);
-    outline-offset: 2px;
-}
-
 button {
     font: inherit;
     padding: 0.6rem 1rem;
