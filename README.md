@@ -4,8 +4,6 @@ Names: Tanyawan Kylie Thongsrinoon, Gabrielle Neve Landavora
 
 Emails: thongsrt@uci.edu, glandavo@uci.edu
 
-Note: the README template uses the word "app" to mean the "website" OR "mobile app" you build for this project.
-
 ## Project Basics
 1. What framework(s) did you use?
 Angular
