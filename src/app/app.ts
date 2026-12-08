@@ -4,11 +4,9 @@ import { RouterLink, RouterOutlet } from '@angular/router';
 @Component({
   imports: [RouterLink, RouterOutlet],
   selector: 'app-root',
-  // styleUrl: './app.css',
-  // templateUrl: './app.html',
   template: `
     <header class="site-header">
-      <a class="logo" routerLink="/">Pantry &amp; Page</a>
+      <a class="logo" routerLink="/">Pantry</a>
       <nav>
         <a routerLink="/">Search</a>
         <a routerLink="/favorites">Favorites</a>
@@ -20,6 +18,4 @@ import { RouterLink, RouterOutlet } from '@angular/router';
     <footer>Recipes from TheMealDB</footer>
   `,
 })
-export class App {
-  // protected readonly title = signal('a5');
-}
+export class App { }

@@ -173,7 +173,7 @@ app-recipe-card {
 
 @media (max-width: 800px) {
     .grid {
-        grid-template-columns: repeat(2, 1 fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .details {
@@ -201,4 +201,18 @@ nav a {
 :focus-visible {
     outline: 3px solid var(--red);
     outline-offset: 2px;
+}
+
+button {
+    font: inherit;
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: var(--radius);
+    background: var(--blue);
+    color: var(--white);
+    cursor: pointer;
+}
+
+.card button {
+    margin-top: 0.75rem;
 }

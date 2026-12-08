@@ -18,6 +18,13 @@ Angular
 
 
 4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
+    https://www.themealdb.com/api.php
+
+    https://themealdb.com/documentation
+
+    I also asked Claude this prompt on how to get images from the mealDB to use in the site:
+
+    "If I am using this database [link] would i use the <img [src]=blank alt=""> syntax? what file would I supposedly use it in?"
 
 
 

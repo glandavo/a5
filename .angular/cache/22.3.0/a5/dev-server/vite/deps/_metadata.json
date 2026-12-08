@@ -1,45 +1,55 @@
 {
-  "hash": "4b847b93",
-  "configHash": "20ff1e6a",
+  "hash": "ded8574e",
+  "configHash": "c3bdaa6f",
   "lockfileHash": "fd33bc96",
-  "browserHash": "0f81682e",
+  "browserHash": "ceee85de",
   "optimized": {
     "@angular/common/http": {
       "src": "../../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
       "file": "@angular_common_http.js",
-      "fileHash": "a5a8cb45",
+      "fileHash": "6407a89a",
       "needsInterop": false
     },
     "@angular/core": {
       "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
       "file": "@angular_core.js",
-      "fileHash": "10262691",
+      "fileHash": "f352ab90",
       "needsInterop": false
     },
     "@angular/platform-browser": {
       "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
       "file": "@angular_platform-browser.js",
-      "fileHash": "dfb15ca8",
+      "fileHash": "190aa980",
       "needsInterop": false
     },
     "@angular/router": {
       "src": "../../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
       "file": "@angular_router.js",
-      "fileHash": "387b70c2",
+      "fileHash": "34f9d124",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "56982c16",
       "needsInterop": false
     }
   },
   "chunks": {
-    "core-CIHwh6w0": {
-      "file": "core-CIHwh6w0.js",
+    "core-DhkEolZq": {
+      "file": "core-DhkEolZq.js",
       "isDynamicEntry": false
     },
-    "http-BX4VyJVD": {
-      "file": "http-BX4VyJVD.js",
+    "esm5-Doa4YBQt": {
+      "file": "esm5-Doa4YBQt.js",
       "isDynamicEntry": false
     },
-    "platform-browser-CexgUtxp": {
-      "file": "platform-browser-CexgUtxp.js",
+    "http-Cdp0wdNq": {
+      "file": "http-Cdp0wdNq.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-D6CSj5bx": {
+      "file": "platform-browser-D6CSj5bx.js",
       "isDynamicEntry": false
     }
   }
