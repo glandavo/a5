@@ -6,6 +6,7 @@ Emails: thongsrt@uci.edu, glandavo@uci.edu
 
 ## Project Basics
 1. What framework(s) did you use?
+
 Angular
 
 
@@ -34,6 +35,10 @@ This took around 74 hours to complete, although we don't think we achieved all t
     We also asked Claude what kinds of files would be needed to make another page.
 
     "What kind of files would be needed to make another page? I already created a pages folder. Would I need ts or additional html pages?"
+
+    We also asked for a refresher how to use the grid layout:
+
+    "Could you give me a quick refresher how to use grid layout in CSS, or the simple syntax of how I would create one? Would this go in our styles.css file?"
 
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
